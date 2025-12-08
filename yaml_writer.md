@@ -9,17 +9,17 @@
 ### Version information:
   
 - Package: yaml_writer
-- Version: 0.1.0
-- Generated: 2025-08-30T23:49:18
+- Version: 0.1.1
+- Generated: 2025-12-08T15:25:32
 - Author(s): Yutaka Morioka(sasyupi@gmail.com)
 - Maintainer(s): Yutaka Morioka(sasyupi@gmail.com)
 - License: MIT
-- File SHA256: `F*591596323BF7494B333A351F1641181F955965D15DB6760A39F8287B0B18D66A` for this version
-- Content SHA256: `C*B77FC680659D0A6EB5760D0C2AD145B97ABC86B602E3F40456E1D20861088E97` for this version
+- File SHA256: `F*355ED0EB5AB4257499B11E4BD9D9F1745492C632B1CF6366DA9D41D0850A9332` for this version
+- Content SHA256: `C*190DAC03CFA3336D0B3C7A33D01A93FE57566A23253754D3BAC982A1F3FB0DA5` for this version
   
 ---
  
-# The `yaml_writer` package, version: `0.1.0`;
+# The `yaml_writer` package, version: `0.1.1`;
   
 ---
  
@@ -85,7 +85,7 @@ Function   : Export a SAS dataset into YAML format.
    - ds=       : Target SAS dataset
    - wh=       : (Optional) WHERE clause to filter observations
    - varlist=  : Variables to output, separated by spaces
-   - indent=   : Indentation level (1 → 2 spaces, 2 → 4 spaces, …)
+   - indent=   : Indentation level (1 -> 2 spaces, 2 -> 4 spaces, ...)
    - cat=      : Structure type
                    * mapping
                        Name: Alfred
@@ -96,6 +96,17 @@ Function   : Export a SAS dataset into YAML format.
                    * mappingsequence
                        - Name: Alfred
                          Age: 14
+  - keyvar=   : (Optional) Key override for YAML mapping keys.
+                When keyvar= is blank (default), each YAML key is taken from
+                the corresponding variable name in varlist=. 
+                When keyvar= is provided, the same key name is used for all
+                variables in varlist= for each observation. This is mainly
+                intended for "key/value" style exports, where:
+                  - keyvar= specifies the YAML key to print, and
+                  - varlist= should typically contain a single value variable.
+                Example use case: exporting meta key-value pairs as
+                "meta: <key>: <value>" by calling a variant like
+                dataset_export1(keyvar=key, varlist=value).
 
 Example    :
 %yaml_start()
