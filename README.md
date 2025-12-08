@@ -49,7 +49,20 @@ person: &nw.;
 ~~~
 
 <img width="242" height="130" alt="Image" src="https://github.com/user-attachments/assets/40f096d9-e85a-47a3-9ee2-a7a8e46a185e" />
-  
+
+~~~sas
+%yaml_start()
+sashelp.class: &nw.;
+%dataset_export(ds=sashelp.class
+             ,wh=%nrbquote(AGE in (13:15))
+             ,cat=mapping
+             ,keyvar=NAME
+             ,varlist=AGE
+             ,indent=1)
+%yaml_end();
+~~~
+<img width="218" height="302" alt="image" src="https://github.com/user-attachments/assets/10b5a90f-fec9-4fe9-b66e-e56f5e59f5fd" />
+
 ---
 
 
@@ -91,6 +104,17 @@ Function   : Export a SAS dataset into YAML format.
                    * mappingsequence
                        - Name: Alfred
                          Age: 14
+  - keyvar=   : (Optional) Key override for YAML mapping keys.
+                When keyvar= is blank (default), each YAML key is taken from
+                the corresponding variable name in varlist=. 
+                When keyvar= is provided, the same key name is used for all
+                variables in varlist= for each observation. This is mainly
+                intended for "key/value" style exports, where:
+                  - keyvar= specifies the YAML key to print, and
+                  - varlist= should typically contain a single value variable.
+                Example use case: exporting meta key-value pairs as
+                "meta: <key>: <value>" by calling a variant like
+                dataset_export1(keyvar=key, varlist=value).
 ~~~
 
 Example    :  
