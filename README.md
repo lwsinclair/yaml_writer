@@ -179,6 +179,9 @@ class_inline: &nw.;
 
 ## Notes on versions history
 
+- 0.1.1(08December2025):
+Added keyvar parameter to %dataset_export().  
+Display null for missing values.  
 - 0.1.0(31August2025): Initial version.
 
 ---
