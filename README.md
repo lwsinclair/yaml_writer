@@ -81,7 +81,8 @@ person: &nw.;
 %yaml_end();
 ~~~
 
-<img width="242" height="130" alt="Image" src="https://github.com/user-attachments/assets/40f096d9-e85a-47a3-9ee2-a7a8e46a185e" />
+<img width="392" height="382" alt="image" src="https://github.com/user-attachments/assets/e388833d-2d8b-4bd9-9ba0-c3f9e0bfe4f3" />
+
   
 ---
 
