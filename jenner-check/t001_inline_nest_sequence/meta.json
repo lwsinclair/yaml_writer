@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_inline_nest_sequence",
+  "source_file": "yaml_writer/06_macro/inline_nest.sas",
+  "source_blob_sha": "76f5292f66e530dfe1ee77ae00d13dea2e52a90f",
+  "source_commit": "0172baa5f28e39868da48cfe31a2840c14aaa0a0",
+  "tier": "library_caller",
+  "notes": "Caller for %inline_nest with cat=sequence. The macro body is reproduced verbatim from yaml_writer/06_macro/inline_nest.sas with the single substitution of count(varlist, ' ') for countw(varlist). Applies the macro to sashelp.class to produce compact inline sequences like [Amir, 13] and [61.2, 95]."
+}

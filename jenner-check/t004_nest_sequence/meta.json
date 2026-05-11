@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_nest_sequence",
+  "source_file": "yaml_writer/06_macro/nest.sas",
+  "source_blob_sha": "3186c7f77cb18472127221cd6b40316e2e4185c0",
+  "source_commit": "0172baa5f28e39868da48cfe31a2840c14aaa0a0",
+  "tier": "library_caller",
+  "notes": "Caller for %nest with cat=sequence and indent=2. The macro body is reproduced verbatim from yaml_writer/06_macro/nest.sas with the single substitution of count(varlist, ' ') for countw(varlist). Packs HEIGHT, WEIGHT, AGE into a single BODY column carrying the YAML block-sequence notation ('- value') with &nw; newline placeholders."
+}

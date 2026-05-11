@@ -1,0 +1,28 @@
+
+PROC PRINT: class_inline_mapping
+-------------------------------------------------------------------------------
+
+                               Obs     NAME  AGE  HEIGHT  WEIGHT                  HW_INLINE
+                             -----  -------  ---  ------  ------  -------------------------
+                                 1  Amir      13    61.2      95  HEIGHT: 61.2, WEIGHT: 95
+                                 2  Bethany   14    63.8     105  HEIGHT: 63.8, WEIGHT: 105
+                                 3  Carlos    12    58.5      88  HEIGHT: 58.5, WEIGHT: 88
+                                 4  Diana     11      53    62.5  HEIGHT: 53, WEIGHT: 62.5
+                                 5  Ethan     15      68     130  HEIGHT: 68, WEIGHT: 130
+                                 6  Fiona     13    60.5      92  HEIGHT: 60.5, WEIGHT: 92
+                                 7  George    14    65.5     115  HEIGHT: 65.5, WEIGHT: 115
+                                 8  Hannah    12      57      78  HEIGHT: 57, WEIGHT: 78
+                                 9  Ivan      11    55.8      72  HEIGHT: 55.8, WEIGHT: 72
+                                10  Julia     15      64     108  HEIGHT: 64, WEIGHT: 108
+                                11  Kevin     16    70.5     145  HEIGHT: 70.5, WEIGHT: 145
+                                12  Lily      14      62    97.5  HEIGHT: 62, WEIGHT: 97.5
+                                13  Marco     12    59.3      85  HEIGHT: 59.3, WEIGHT: 85
+                                14  Nadia     13    61.8      93  HEIGHT: 61.8, WEIGHT: 93
+                                15  Oscar     15    67.2     128  HEIGHT: 67.2, WEIGHT: 128
+                                16  Priya     12    55.5      75  HEIGHT: 55.5, WEIGHT: 75
+                                17  Quinn     13      63     100  HEIGHT: 63, WEIGHT: 100
+                                18  Rosa      11    52.5      58  HEIGHT: 52.5, WEIGHT: 58
+                                19  Samuel    14      66     120  HEIGHT: 66, WEIGHT: 120
+
+-------------------------------------------------------------------------------
+

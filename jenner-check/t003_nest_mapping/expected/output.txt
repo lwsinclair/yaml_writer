@@ -1,0 +1,28 @@
+
+PROC PRINT: class_nested_mapping
+-------------------------------------------------------------------------------
+
+                                   Obs     NAME                                     HW
+                                 -----  -------  -------------------------------------
+                                     1  Amir     HEIGHT: 61.2 &nw;         WEIGHT: 95
+                                     2  Bethany  HEIGHT: 63.8 &nw;         WEIGHT: 105
+                                     3  Carlos   HEIGHT: 58.5 &nw;         WEIGHT: 88
+                                     4  Diana    HEIGHT: 53 &nw;         WEIGHT: 62.5
+                                     5  Ethan    HEIGHT: 68 &nw;         WEIGHT: 130
+                                     6  Fiona    HEIGHT: 60.5 &nw;         WEIGHT: 92
+                                     7  George   HEIGHT: 65.5 &nw;         WEIGHT: 115
+                                     8  Hannah   HEIGHT: 57 &nw;         WEIGHT: 78
+                                     9  Ivan     HEIGHT: 55.8 &nw;         WEIGHT: 72
+                                    10  Julia    HEIGHT: 64 &nw;         WEIGHT: 108
+                                    11  Kevin    HEIGHT: 70.5 &nw;         WEIGHT: 145
+                                    12  Lily     HEIGHT: 62 &nw;         WEIGHT: 97.5
+                                    13  Marco    HEIGHT: 59.3 &nw;         WEIGHT: 85
+                                    14  Nadia    HEIGHT: 61.8 &nw;         WEIGHT: 93
+                                    15  Oscar    HEIGHT: 67.2 &nw;         WEIGHT: 128
+                                    16  Priya    HEIGHT: 55.5 &nw;         WEIGHT: 75
+                                    17  Quinn    HEIGHT: 63 &nw;         WEIGHT: 100
+                                    18  Rosa     HEIGHT: 52.5 &nw;         WEIGHT: 58
+                                    19  Samuel   HEIGHT: 66 &nw;         WEIGHT: 120
+
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-05-11T10:40:00Z",
+  "_captured_engine": "local-jenner-0.1.0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote class_inline_mapping (19 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 19 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "PROC PRINT: class_inline_mapping",
+    "HEIGHT: 61.2, WEIGHT: 95",
+    "HEIGHT: 66, WEIGHT: 120"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

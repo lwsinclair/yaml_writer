@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_nest_mapping",
+  "source_file": "yaml_writer/06_macro/nest.sas",
+  "source_blob_sha": "3186c7f77cb18472127221cd6b40316e2e4185c0",
+  "source_commit": "0172baa5f28e39868da48cfe31a2840c14aaa0a0",
+  "tier": "library_caller",
+  "notes": "Caller for %nest with cat=mapping and indent=3. The macro body is reproduced verbatim from yaml_writer/06_macro/nest.sas with the single substitution of count(varlist, ' ') for countw(varlist). The macro packs HEIGHT and WEIGHT into a single HW column carrying multi-line YAML mapping notation with &nw; placeholders for the downstream PROC STREAM newline expansion."
+}

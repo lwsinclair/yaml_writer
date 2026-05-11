@@ -1,0 +1,25 @@
+{
+  "_captured_at": "2026-05-11T10:40:00Z",
+  "_captured_engine": "local-jenner-0.1.0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote class_inline_sequence (19 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 19 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "PROC PRINT: class_inline_sequence",
+    "[Amir, 13]",
+    "[61.2, 95]",
+    "[Samuel, 14]"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
